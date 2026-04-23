@@ -1,36 +1,28 @@
 pipeline {
     agent any
 
-    tools {
-        jdk 'jdk21' 
-        maven 'maven3'  // 👈 THIS IS MISSING
+    options {
+        skipDefaultCheckout()
     }
 
     stages {
 
-        stage('Build') {
+        stage('Checkout') {
             steps {
-                bat 'mvn clean compile'
+                git branch: 'main', url: 'https://github.com/Shra2411/extentreport.git'
             }
         }
 
-        stage('Test') {
+        stage('Build & Test') {
             steps {
-                bat 'mvn test'
+                bat 'mvn clean test'
             }
         }
 
-        stage('Report') {
+        stage('Allure Report') {
             steps {
-                publishHTML(target: [
-                    reportDir: 'target',
-                    reportFiles: 'ExtentReport.html',
-                    reportName: 'Test Report',
-                    keepAll: true,
-                    alwaysLinkToLastBuild: true,
-                    allowMissing: false
-                ])
+                allure includeProperties: false, jdk: '', results: [[path: 'allure-results']]
             }
         }
     }
-}
+}'
