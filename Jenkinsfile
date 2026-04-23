@@ -2,7 +2,8 @@ pipeline {
     agent any
 
     tools {
-        jdk 'jdk21'   // 👈 THIS IS MISSING
+        jdk 'jdk21' 
+        maven 'maven3'  // 👈 THIS IS MISSING
     }
 
     stages {
