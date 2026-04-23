@@ -21,7 +21,7 @@ public class DriverFactory {
              options.addArguments("--window-size=1920,1080"); 
 
             // ✅ USE THIS (your working Grid URL)
-            String gridUrl = "http://172.31.8.161:4444";
+            String gridUrl = "http://localhost:4444";;
 
             driver.set(new RemoteWebDriver(
                     new URL(gridUrl),

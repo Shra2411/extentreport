@@ -1,12 +1,29 @@
 -------------------------------------------------------------------------------
 Test set: runners.TestRunner
 -------------------------------------------------------------------------------
-Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 90.71 s <<< FAILURE! -- in runners.TestRunner
-runners.TestRunner.runScenario["Verify login with multiple credentials", "Login functionality on DemoQA"](1) -- Time elapsed: 29.61 s <<< FAILURE!
-java.lang.AssertionError: Login should be successful expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps1.user_should_see_result(LoginSteps1.java:39)
-	at ✽.user should see "Login Successful"(file:///C:/Users/aditi/Desktop/capg%20training/SeleniumGrid/extentreport-selenium/src/test/resources/features/multiple.feature:7)
+Tests run: 5, Failures: 5, Errors: 0, Skipped: 0, Time elapsed: 102.9 s <<< FAILURE! -- in runners.TestRunner
+runners.TestRunner.runScenario["Verify login with multiple credentials", "Login functionality on DemoQA"](1) -- Time elapsed: 21.22 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+	at stepdefinitions.LoginSteps1.user_is_on_login_page(LoginSteps1.java:23)
+	at ✽.user is on login page(file:///D:/extentreport-selenium/src/test/resources/features/multiple.feature:4)
+
+runners.TestRunner.runScenario["Verify login with multiple credentials", "Login functionality on DemoQA"](2) -- Time elapsed: 20.07 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+	at stepdefinitions.LoginSteps1.user_is_on_login_page(LoginSteps1.java:23)
+	at ✽.user is on login page(file:///D:/extentreport-selenium/src/test/resources/features/multiple.feature:4)
+
+runners.TestRunner.runScenario["Verify login with multiple credentials", "Login functionality on DemoQA"](3) -- Time elapsed: 20.08 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+	at stepdefinitions.LoginSteps1.user_is_on_login_page(LoginSteps1.java:23)
+	at ✽.user is on login page(file:///D:/extentreport-selenium/src/test/resources/features/multiple.feature:4)
+
+runners.TestRunner.runScenario["Verify login with multiple credentials", "Login functionality on DemoQA"](4) -- Time elapsed: 20.08 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+	at stepdefinitions.LoginSteps1.user_is_on_login_page(LoginSteps1.java:23)
+	at ✽.user is on login page(file:///D:/extentreport-selenium/src/test/resources/features/multiple.feature:4)
+
+runners.TestRunner.runScenario["Verify login with multiple credentials", "Login functionality on DemoQA"](5) -- Time elapsed: 20.05 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+	at stepdefinitions.LoginSteps1.user_is_on_login_page(LoginSteps1.java:23)
+	at ✽.user is on login page(file:///D:/extentreport-selenium/src/test/resources/features/multiple.feature:4)
 
